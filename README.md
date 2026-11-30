@@ -77,4 +77,4 @@ The project focuses on describing historical trends rather than establishing the
 
 ## Future Improvements
 
-Potential next steps include developing interactive visualizations, exploring enrollment trends by academic level and demographic group, and investigating historical data inconsistencies.
+Potential next steps include developing interactive visualizations, exploring enrollment trends by academic level and demographic group, and investigating historical data inconsistencies.yes
